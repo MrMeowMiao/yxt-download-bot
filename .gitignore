@@ -1,0 +1,44 @@
+# Local configuration and backups
+.env
+.env.*
+!.env.example
+.envrc
+*.env
+*.bak
+*.save
+*~
+*.swp
+# Credentials, browser state and keys
+*cookie*
+*.pem
+*.key
+*.p12
+*.session*
+*.sqlite*
+*.db
+secrets/
+# Python and macOS
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/
+# Generated output
+logs/
+*.log
+*.part
+*.ytdl
+.tg-ytdlp-tmp/
+*.mp4
+*.m4a
+*.mp3
+*.mkv
+*.webm
+*.vtt
+*.srt
+*.zip
+*.plist
+!deploy/local.meow.tg-ytdlp.plist
