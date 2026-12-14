@@ -1,0 +1,4 @@
+# Python 3.11+。以下版本已在 macOS 的 Python 3.12 下验证。
+aiogram==3.34.0
+yt-dlp[default]==2026.12.12
+python-dotenv==1.2.4
